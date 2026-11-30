@@ -1507,10 +1507,9 @@
       <DecoderType>Lenz Standard+</DecoderType>
       <Address>877</Address>
       <Functions>Lichtwechsel</Functions>
-      <StartDate>2021-04-04T00:00:00</StartDate>
+      <StartDate>2026-11-30T11:50:26.1873419+01:00</StartDate>
       <LastDate>2023-02-02T00:00:00</LastDate>
       <TrainId>60</TrainId>
-      <Storage>Vitrine</Storage>
     </Vehicle>
     <Vehicle>
       <Id>80</Id>
@@ -1526,10 +1525,9 @@
       <PurchaseDate>1992-12-24T00:00:00</PurchaseDate>
       <Notes>Fliegender Hamburger</Notes>
       <Address xsi:nil="true" />
-      <StartDate xsi:nil="true" />
+      <StartDate>2026-11-30T11:50:26.1873419+01:00</StartDate>
       <LastDate xsi:nil="true" />
       <TrainId>0</TrainId>
-      <Storage>Vitrine</Storage>
     </Vehicle>
     <Vehicle>
       <Id>81</Id>
@@ -11688,7 +11686,7 @@
       <Address>4061</Address>
       <Functions>Lichtwechsel</Functions>
       <StartDate>2026-01-10T10:51:09.3351271+01:00</StartDate>
-      <LastDate>2023-02-18T00:00:00+01:00</LastDate>
+      <LastDate>2026-11-30T12:20:12.7812603+01:00</LastDate>
       <TrainId>0</TrainId>
       <Storage>Elektro | 2</Storage>
     </Vehicle>
@@ -12174,7 +12172,7 @@
       <DecoderType>ZIMO MX630P16</DecoderType>
       <Address>1041</Address>
       <Functions>Lichtwechsel</Functions>
-      <StartDate>2023-03-26T00:00:00+01:00</StartDate>
+      <StartDate>2026-11-30T12:08:28.4760472+01:00</StartDate>
       <LastDate>2024-05-02T16:45:19.8629933+02:00</LastDate>
       <TrainId>0</TrainId>
       <Storage>Elektro | 2</Storage>
@@ -13824,8 +13822,9 @@
       <DecoderType>ESU LokSound</DecoderType>
       <Address>1816</Address>
       <StartDate>2026-04-23T13:25:54.8999757+02:00</StartDate>
-      <LastDate xsi:nil="true" />
+      <LastDate>2026-11-30T11:46:15.9053023+01:00</LastDate>
       <TrainId>78</TrainId>
+      <Storage>Vitrine</Storage>
     </Vehicle>
     <Vehicle>
       <Id>718</Id>
@@ -13843,8 +13842,9 @@
       <Notes>Vindobona</Notes>
       <Address xsi:nil="true" />
       <StartDate>2026-04-23T13:25:54.8999757+02:00</StartDate>
-      <LastDate xsi:nil="true" />
+      <LastDate>2026-11-30T11:46:15.9053023+01:00</LastDate>
       <TrainId>0</TrainId>
+      <Storage>Vitrine</Storage>
     </Vehicle>
     <Vehicle>
       <Id>719</Id>
@@ -13862,8 +13862,9 @@
       <Notes>Vindobona</Notes>
       <Address xsi:nil="true" />
       <StartDate>2026-04-23T13:25:54.8999757+02:00</StartDate>
-      <LastDate xsi:nil="true" />
+      <LastDate>2026-11-30T11:46:15.9053023+01:00</LastDate>
       <TrainId>0</TrainId>
+      <Storage>Vitrine</Storage>
     </Vehicle>
     <Vehicle>
       <Id>720</Id>
@@ -13881,8 +13882,9 @@
       <Notes>Vindobona</Notes>
       <Address xsi:nil="true" />
       <StartDate>2026-04-23T13:25:54.8999757+02:00</StartDate>
-      <LastDate xsi:nil="true" />
+      <LastDate>2026-11-30T11:46:15.9053023+01:00</LastDate>
       <TrainId>0</TrainId>
+      <Storage>Vitrine</Storage>
     </Vehicle>
     <Vehicle>
       <Id>721</Id>
@@ -14689,7 +14691,7 @@
       <Id>60</Id>
       <Name>Fliegender Hamburger</Name>
       <Category>Pendelzug H</Category>
-      <StartDate xsi:nil="true" />
+      <StartDate>2026-11-30T11:50:26.1873419+01:00</StartDate>
       <LastDate>2023-02-02T00:00:00</LastDate>
       <EngineId>79</EngineId>
       <Vehicles>80</Vehicles>
@@ -14852,7 +14854,7 @@
       <Name>Vindobona neu</Name>
       <Category>Pendelzug H</Category>
       <StartDate>2026-04-23T13:25:54.8999757+02:00</StartDate>
-      <LastDate xsi:nil="true" />
+      <LastDate>2026-11-30T11:46:15.9053023+01:00</LastDate>
       <EngineId>717</EngineId>
       <Vehicles>718;719;720</Vehicles>
     </Train>
